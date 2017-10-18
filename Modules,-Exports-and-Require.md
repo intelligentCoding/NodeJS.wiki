@@ -1,0 +1,4 @@
+Modules: <br/>
+A module is a reusable block of code hose existence does not accidentally impact other code. Major languages have this feature and JavaScript didn't' have this before. In Fact this is the new feature of JavaScript in ES6 the lattest version. However at the of NodeJS creation JavaScript didn't have it. It didnt' have the ways to protect your code to be able to write your code in module like format. There was a work around but it wasn't officially supported part of the language. SO NodeJS needed to give us the ability to built code Modules, reusable blocks that wouldn't impact other codes in rest of an application. <br/>
+CommonJS Modules:<br/>
+It is an agreed upon standard for how code modules should be structured. It is set of standards. 
