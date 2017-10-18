@@ -3,5 +3,15 @@ A module is a reusable block of code hose existence does not accidentally impact
 ### CommonJS Modules:<br/>
 It is an agreed upon standard for how code modules should be structured. It is set of standards. <br/>
 ## Module Example<br/>
-|app1.js|greetings.js|
-|-------|------------|
+greetings.js This files has a module that it exports. <br/>
+```js
+var greet = function (){
+    console.log('Hell0 People');
+}
+module.exports = greet;
+```
+app1.js is a file that imports that file and uses it. <b/>
+```js
+var greet2 = require('./greetings.js');
+greet2();
+```
