@@ -2,7 +2,7 @@ Everything you do with other types, you can do that with Functions. YOu use func
 ### Function Expression: <br/>
 A block of code that results in a value. Function expression are possible in JavaScript. Functions expressions are possible in JavaScript because functions are first-class in JavaScript. 
 
-```j
+```js
 function greet(){
     console.log('Hello');
 }
