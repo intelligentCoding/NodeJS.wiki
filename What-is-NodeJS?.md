@@ -1,4 +1,4 @@
-Node is written in C++. Although everything we say see about Node is JavaScript but Node itself written in c++ because the v8 the JavaScript Engine is written in C++. So Node that adds on the JavaScript engine is written C++. To know Node we do not need to learn C++. 
+Node is written in C++. Although everything we say and see about Node is JavaScript but Node itself written in c++ because of the V8 JavaScript Engine that is written in C++. So Node that adds on the JavaScript engine is written C++. To know Node we do not need to learn C++. 
 Ecmascript:
 Is the standard that Javascript is based on. Javascript was invented first but then different browser make started making their own JavaScripts engines. ECMA made a standard for Javascript called ECMASCRIPT. All JavaScript engines are based on ECMASCRIPT.
 ### JavaScript Engine:
