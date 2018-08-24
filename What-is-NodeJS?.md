@@ -9,4 +9,6 @@ Google's V8 engine is open source it is available to look at, to use and even ch
 V8 engine can run standalone or it can be embedded into any C++ application. If you are writing c++ program, you can put V8 inside your programme can run it. V8 has hooks that you can use in your c++ programme. <br/>
 C++ has far more features then JavaScript. JavaScript was essentially designed for browsers, it wasn't to deal with lower level operations for example dealing with files and folders in your hard drive or connecting to database. C++ was designed to do that, it was designed closer to the machine. So that means i can write things in c++ that JavaScript doesn't have and make any thing that i can do in C++ available to my JavaScript Code. </br>
 # So What is NodeJS?
-V8 is designed so we can embed in other c++ programs and make features in C++ available to JavaScript, and be able to be called and invoked through JavaScript. It can essentially add features. This is what NodeJS is! NodeJS is a C++ Programme with V8 Embedded which has added wealth of great features that makes it suitable to be a server technology. 
+V8 is designed so we can embed in other c++ programs and make features in C++ available to JavaScript, and be able to be called and invoked through JavaScript. It can essentially add features. This is what NodeJS is! NodeJS is a C++ Programme with V8 Embedded which has added wealth of great features that makes it suitable to be a server technology. </br>
+# Command Line Interface (CLI):
+A utility to type commands to your computer rather than clicking. 
