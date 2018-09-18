@@ -15,3 +15,5 @@ app1.js is a file that imports that file and uses it. <b/>
 var greet2 = require('./greetings.js');
 greet2();
 ```
+
+**require is a function, that you pass a 'path' to and module.exports is what the require function returns.** This works because your code is actually wrapped in a function that is given these things as function parameters. 
