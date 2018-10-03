@@ -104,3 +104,5 @@ To make nodeJS events we do not need **emitter.js** file and need to do followin
 ```javascript
 var Emitter = require("events");
 ```
+## Magic String:
+A string that has some special meaning in our code. This is bad because it makes it easy for a typo to cause a bug, and hard for tools to help us find it. 
