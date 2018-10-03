@@ -49,8 +49,8 @@ hello world 1<br/>
 hello world 2<br/>
 hello world 3<br/>
 
-### Node Event Emitter:
- Building own events
+## Node Event Emitter:
+ ### Building own events
 ### emitter.js
 ```javascript
 //We will use function constructor to make multiple emitter
