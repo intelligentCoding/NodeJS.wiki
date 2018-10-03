@@ -48,3 +48,52 @@ hello<br/>
 hello world 1<br/>
 hello world 2<br/>
 hello world 3<br/>
+
+### Node Event Emitter:
+ Building own events
+### emitter.js
+```javascript
+//We will use function constructor to make multiple emitter
+
+function Emitter() {
+  //It will have one property
+  this.events = {};
+}
+
+Emitter.prototype.on = function(type, listener) {
+  this.events[type] = this.events[type] || [];
+  this.events[type].push(listener);
+};
+//NOw we want to say somethign happened.\
+
+Emitter.prototype.emit = function(type) {
+  if (this.events[type]) {
+    this.events[type].forEach(function(listener) {
+      listener();
+    });
+  }
+};
+
+module.exports = Emitter;
+
+```
+### app.js
+```javascript
+var Emitter = require("./emitter");
+
+var emtr = new Emitter();
+emtr.on("greet", function() {
+  console.log("Somewhere someone said Hello!");
+});
+
+emtr.on("greet", function() {
+  console.log("A greeting Occurred!");
+});
+console.log("Hello");
+emtr.emit("greet");
+
+```
+### Results:
+Hello<br/>
+Somewhere someone said Hello!<br/>
+A greeting Occurred!<br/>
