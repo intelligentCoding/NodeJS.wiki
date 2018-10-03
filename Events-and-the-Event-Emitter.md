@@ -42,9 +42,9 @@ arr.forEach(function(item) {
 });
 ```
 ### Results:
-hello
-hello
-hello
-hello world 1
-hello world 2
-hello world 3
+hello<br/>
+hello<br/>
+hello<br/>
+hello world 1<br/>
+hello world 2<br/>
+hello world 3<br/>
