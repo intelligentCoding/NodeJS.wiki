@@ -1,2 +1,8 @@
-Event: <br/>
-Something that has happened in our app that we can respond to. 
+### Event: <br/>
+Something that has happened in our app that we can respond to. <br/>
+**In node we actually talk about two different kinds of events.<br/>**
+System Events:
+These events come from C++ core thanks to library **libuv**. It's the c++ library which part of nodeJS that deals with the events coming from computer system like 'finish reading the file', 'file has uploaded already'
+Custom Events:
+These events are in JavaScript core, it's the java script library of events that deal with the event we create. This is event JavaScript within JavaScript core. 
+![](http://i68.tinypic.com/x2802u.jpg)
