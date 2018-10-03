@@ -97,3 +97,10 @@ emtr.emit("greet");
 Hello<br/>
 Somewhere someone said Hello!<br/>
 A greeting Occurred!<br/>
+
+### NodeJS emitters:
+To make nodeJS events we do not need **emitter.js** file and need to do following changes to **app.js**
+
+```javascript
+var Emitter = require("events");
+```
