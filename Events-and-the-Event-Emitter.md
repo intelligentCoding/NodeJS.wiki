@@ -6,3 +6,45 @@ These events come from C++ core thanks to library **libuv**. It's the c++ librar
 Custom Events:
 These events are in JavaScript core, it's the java script library of events that deal with the event we create. This is event JavaScript within JavaScript core. 
 ![](http://i68.tinypic.com/x2802u.jpg)
+### Object Properties and Arrays:
+```javascript
+//Object properties and methods
+var obj = {
+  greet: "hello"
+};
+console.log(obj.greet);
+
+//I can also use this sytax
+console.log(obj["greet"]);
+
+//I can also do this
+var prop = "greet";
+console.log(obj[prop]);
+
+//Function and arrays
+
+var arr = [];
+
+arr.push(function() {
+  console.log("hello world 1");
+});
+
+arr.push(function() {
+  console.log("hello world 2");
+});
+
+arr.push(function() {
+  console.log("hello world 3");
+});
+
+arr.forEach(function(item) {
+  item();
+});
+```
+### Results:
+hello
+hello
+hello
+hello world 1
+hello world 2
+hello world 3
