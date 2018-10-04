@@ -104,5 +104,36 @@ To make nodeJS events we do not need **emitter.js** file and need to do followin
 ```javascript
 var Emitter = require("events");
 ```
-## Magic String:
+### Magic String:
 A string that has some special meaning in our code. This is bad because it makes it easy for a typo to cause a bug, and hard for tools to help us find it. 
+
+## Inheriting from event emitter
+
+```javascript
+var EventEmitter = require("events");
+var util = require("util");
+
+function Greetr() {
+  this.greeting = "hello world!";
+}
+//What we doing is that we telling that any object created from Greeter() should have access to prototype properties of event emitter.
+util.inherits(Greetr, EventEmitter);
+
+//We can still add our own extra method and properties.
+
+Greetr.prototype.greet = function(data) {
+  console.log(this.greeting + " : " + data);
+  //since We have access to all EventEmitter properties we can do this.
+  this.emit("greet", data);
+};
+
+var greeter1 = new Greetr();
+greeter1.on("greet", function(data) {
+  console.log("someone Greeting!: " + data);
+});
+greeter1.greet("Kashif");
+
+```
+**This is what happening**
+![](http://i67.tinypic.com/24m9852.jpg)
+![](http://i66.tinypic.com/jj1szq.jpg)
