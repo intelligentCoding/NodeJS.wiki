@@ -137,3 +137,27 @@ greeter1.greet("Kashif");
 **This is what happening**
 ![](http://i67.tinypic.com/24m9852.jpg)
 ![](http://i66.tinypic.com/jj1szq.jpg)
+### Simpler example of this inheritance is following. 
+
+```javascript
+var util = require('util');
+
+function Person() {
+	this.firstname = 'John';
+	this.lastname = 'Doe';
+}
+
+Person.prototype.greet = function() {
+	console.log('Hello ' + this.firstname + ' ' + this.lastname);
+}
+
+function Policeman() {
+	Person.call(this);
+	this.badgenumber = '1234';
+}
+
+util.inherits(Policeman, Person);
+// So the object created with new Policeman() has all the methods and properties from Person.  
+var officer = new Policeman();
+officer.greet();
+```
