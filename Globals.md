@@ -78,3 +78,16 @@ var checkMaximum = function () {
 ```
 ### require
 The require function is the easiest way to include modules that exist in separate files. The basic functionality of require is that it reads a javascript file, executes the file, and then proceeds to return the exports object. More about modules and the require() function discussed below.
+```javascript
+var readline = require("readline");
+
+var r1 = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout
+});
+r1.question("Enter your name: ", function(replyFromUser) {
+  console.log("Hello " + replyFromUser);
+  //close the readline
+  r1.close();
+});
+```
