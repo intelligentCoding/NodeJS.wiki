@@ -52,3 +52,27 @@ setTimeout(function(){
     console.log("Hello after 1 second");
 }, 1000);
 ```
+
+### setInterval()
+This function will execute a piece of code (function) after a certain delay and continue to call it repeatedly. It accepts 3 parameters (below) and returns a timeout object<br/>
+**callback Function:** The function to call when the timer elapses.<br/>
+**delay number:** The number of milliseconds to wait before calling the callback
+**[, …arg]** Optional arguments to pass when the callback is called.<br/>
+Note: Unless you want the interval to continue forever, you need to call clearInterval() with the timeout object as a parameter to halt the interval
+
+For example:<br/>
+```javascript
+var count = 1; // global counter
+var maxCount = 5; // global maximum
+
+var myCountInterval = setInterval(function () {
+    console.log("Hello after " + (count++) + " second(s)");
+    checkMaximum();
+}, 1000);
+
+var checkMaximum = function () {
+    if (count > maxCount) {
+        clearInterval(myCountInterval);
+    }
+}
+```
