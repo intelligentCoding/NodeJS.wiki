@@ -12,7 +12,7 @@ Some of the key elements that we will be using are:<br/>
 **process.abort()**
 The process.abort() method causes the Node.js process to exit immediately and generate a core file.<br/>
 
-###process.kill()
+### process.kill()
 The process.kill() method sends the signal to the process identified by pid.
 
 Signal names are strings such as 'SIGINT' or 'SIGHUP'. See Signal Events and kill(2) for more information.
