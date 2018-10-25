@@ -33,3 +33,22 @@ setTimeout(() => {
 
 process.kill(process.pid, "SIGHUP");
 ```
+
+### __filename	
+The filename of the code being executed. This is the resolved absolute path of this code file.
+For example: if our .js file is located in /Users/pcrawford/ex1.js:
+```javascript
+console.log(__filename);
+```
+### setTimeout()
+This function will execute a piece of code (function) after a certain delay. It accepts 3 parameters: <br/>
+**callback Function:** The function to call when the timer elapses.<br/>
+**delay number:** The number of milliseconds to wait before calling the callback<br/>
+**[, …arg]** Optional arguments to pass when the callback is called.<br/>
+**For example:**
+```javascript
+// outputs "Hello after 1 second" to the console
+setTimeout(function(){
+    console.log("Hello after 1 second");
+}, 1000);
+```
